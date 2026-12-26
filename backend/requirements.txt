@@ -1,0 +1,17 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+sqlalchemy>=2.0
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11
+pyarrow>=15.0
+scikit-learn>=1.4
+xgboost>=2.0
+statsmodels>=0.14
+reportlab>=4.0
+openpyxl>=3.1
+python-multipart>=0.0.9
+requests>=2.31
+python-dotenv>=1.0
+# PostgreSQL (optional): psycopg2-binary>=2.9
+# Spark pipeline (optional, needs Java 11+): pyspark>=3.5
