@@ -2,17 +2,9 @@
 
 > A full-stack big-data analytics application that collects, cleans, stores and analyses daily food prices from Tamil Nadu markets. It detects abnormal price spikes, forecasts short-term prices, compares markets, tracks inflation, and exports reports.
 
-**Live demo:** `<your-render-url>`  |  **Author:** Viknesh Kumar (`@vikneshku`)
+**Live demo:** `https://foodpulse-e7aq.onrender.com`  |  **Author:** Viknesh Kumar (`@vikneshku`)
 
 > ⚠️ **Data notice:** the app ships with a reproducible **simulated** dataset, labelled `SIMULATED` everywhere in the UI and exports. Real Agmarknet / DCA / Open-Meteo data can be imported from the Data Pipeline page.
-
----
-
-## 📸 Screenshots
-<!-- Add images to a docs/ folder, then uncomment -->
-<!-- ![Dashboard](docs/dashboard.png) -->
-<!-- ![Market comparison 3D](docs/compare-3d.png) -->
-<!-- ![Price prediction](docs/prediction.png) -->
 
 ---
 
